@@ -1,0 +1,364 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Wall_Area.Main",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Constructorchallenge.Main",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Person.Main",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "SumCalculator.Main",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "ClassesChallenge.Main",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "PaintJob",
+            "request": "launch",
+            "mainClass": "PaintJob",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "ReadingUserInputChallenge",
+            "request": "launch",
+            "mainClass": "ReadingUserInputChallenge",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "ArmStrongNum",
+            "request": "launch",
+            "mainClass": "ArmStrongNum",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Game",
+            "request": "launch",
+            "mainClass": "Game",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "game",
+            "request": "launch",
+            "mainClass": "game",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "DigitSumChallenge",
+            "request": "launch",
+            "mainClass": "DigitSumChallenge",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Whileloop",
+            "request": "launch",
+            "mainClass": "Whileloop",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Sumof3and5",
+            "request": "launch",
+            "mainClass": "Sumof3and5",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "ThePrimeNumberChallenge",
+            "request": "launch",
+            "mainClass": "ThePrimeNumberChallenge",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "NumberOfDaysInMonth",
+            "request": "launch",
+            "mainClass": "NumberOfDaysInMonth",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "NumberinWord",
+            "request": "launch",
+            "mainClass": "NumberinWord",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "InterestCalculator",
+            "request": "launch",
+            "mainClass": "InterestCalculator",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "DayofthehWeek",
+            "request": "launch",
+            "mainClass": "DayofthehWeek",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Switch",
+            "request": "launch",
+            "mainClass": "Switch",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "PlayingCat",
+            "request": "launch",
+            "mainClass": "PlayingCat",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "EqualityPrinter",
+            "request": "launch",
+            "mainClass": "EqualityPrinter",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "MinutesToYearsandDaysCalculator",
+            "request": "launch",
+            "mainClass": "MinutesToYearsandDaysCalculator",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "AreaCalculator",
+            "request": "launch",
+            "mainClass": "AreaCalculator",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "SecondsAndMinutesChallenge",
+            "request": "launch",
+            "mainClass": "SecondsAndMinutesChallenge",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Methodoverloading",
+            "request": "launch",
+            "mainClass": "Methodoverloading",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "MethodChallenge",
+            "request": "launch",
+            "mainClass": "MethodChallenge",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "armstrongnum",
+            "request": "launch",
+            "mainClass": "armstrongnum",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "fibonacciseries",
+            "request": "launch",
+            "mainClass": "fibonacciseries",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "gcd",
+            "request": "launch",
+            "mainClass": "gcd",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Lcm",
+            "request": "launch",
+            "mainClass": "Lcm",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "sumofdigits",
+            "request": "launch",
+            "mainClass": "sumofdigits",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Reverse",
+            "request": "launch",
+            "mainClass": "Reverse",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Primenum",
+            "request": "launch",
+            "mainClass": "Primenum",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "factorial",
+            "request": "launch",
+            "mainClass": "factorial",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Addodd",
+            "request": "launch",
+            "mainClass": "Addodd",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Multipliationtable",
+            "request": "launch",
+            "mainClass": "Multipliationtable",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "ConditionalStatement",
+            "request": "launch",
+            "mainClass": "ConditionalStatement",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "swapnum",
+            "request": "launch",
+            "mainClass": "swapnum",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "pattern3",
+            "request": "launch",
+            "mainClass": "pattern3",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "pattern2",
+            "request": "launch",
+            "mainClass": "pattern2",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "pattern1",
+            "request": "launch",
+            "mainClass": "pattern1",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "table",
+            "request": "launch",
+            "mainClass": "table",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "naturalnumber",
+            "request": "launch",
+            "mainClass": "naturalnumber",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "practice",
+            "request": "launch",
+            "mainClass": "practice",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Largenum",
+            "request": "launch",
+            "mainClass": "Largenum",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "add",
+            "request": "launch",
+            "mainClass": "add",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "calculate",
+            "request": "launch",
+            "mainClass": "calculate",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "evenodd",
+            "request": "launch",
+            "mainClass": "evenodd",
+            "projectName": "JAVA_97cc8ba"
+        },
+        {
+            "type": "java",
+            "name": "sayname",
+            "request": "launch",
+            "mainClass": "sayname",
+            "projectName": "JAVA_97cc8ba"
+        }
+    ]
+}
